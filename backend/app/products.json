@@ -1,0 +1,457 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 25,
+    "rating": 4.2
+  },
+  {
+    "id": 2,
+    "name": "Bluetooth Headphones",
+    "category": "Audio",
+    "price": 80,
+    "rating": 4.6
+  },
+  {
+    "id": 3,
+    "name": "Standing Desk",
+    "category": "Furniture",
+    "price": 250,
+    "rating": 4.8
+  },
+  {
+    "id": 4,
+    "name": "Smartwatch",
+    "category": "Wearables",
+    "price": 120,
+    "rating": 4.4
+  },
+  {
+    "id": 5,
+    "name": "LED Monitor 24\"",
+    "category": "Displays",
+    "price": 150,
+    "rating": 4.7
+  },
+  {
+    "id": 6,
+    "name": "USB-C Docking Station",
+    "category": "Accessories",
+    "price": 90,
+    "rating": 4.3
+  },
+  {
+    "id": 7,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 70,
+    "rating": 4.5
+  },
+  {
+    "id": 8,
+    "name": "Noise Cancelling Earbuds",
+    "category": "Audio",
+    "price": 110,
+    "rating": 4.6
+  },
+  {
+    "id": 9,
+    "name": "Ergonomic Chair",
+    "category": "Furniture",
+    "price": 200,
+    "rating": 4.5
+  },
+  {
+    "id": 10,
+    "name": "Fitness Tracker",
+    "category": "Wearables",
+    "price": 60,
+    "rating": 4.1
+  },
+  {
+    "id": 11,
+    "name": "4K Monitor",
+    "category": "Displays",
+    "price": 300,
+    "rating": 4.9
+  },
+  {
+    "id": 12,
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 40,
+    "rating": 4.0
+  },
+  {
+    "id": 13,
+    "name": "Gaming Headset",
+    "category": "Audio",
+    "price": 85,
+    "rating": 4.2
+  },
+  {
+    "id": 14,
+    "name": "Mini Projector",
+    "category": "Displays",
+    "price": 180,
+    "rating": 4.3
+  },
+  {
+    "id": 15,
+    "name": "Smart Glasses",
+    "category": "Wearables",
+    "price": 220,
+    "rating": 4.6
+  },
+  {
+    "id": 16,
+    "name": "Portable SSD",
+    "category": "Storage",
+    "price": 130,
+    "rating": 4.8
+  },
+  {
+    "id": 17,
+    "name": "Office Lamp",
+    "category": "Furniture",
+    "price": 45,
+    "rating": 4.0
+  },
+  {
+    "id": 18,
+    "name": "Smart Plug",
+    "category": "Electronics",
+    "price": 20,
+    "rating": 4.1
+  },
+  {
+    "id": 19,
+    "name": "Compact Scanner",
+    "category": "Peripherals",
+    "price": 95,
+    "rating": 4.2
+  },
+  {
+    "id": 20,
+    "name": "VR Headset",
+    "category": "Wearables",
+    "price": 350,
+    "rating": 4.9
+  },
+  {
+    "id": 21,
+    "name": "Wireless Charger",
+    "category": "Electronics",
+    "price": 30,
+    "rating": 4.3
+  },
+  {
+    "id": 22,
+    "name": "Smart Light Bulb (2-pack)",
+    "category": "Smart Home",
+    "price": 28,
+    "rating": 4.4
+  },
+  {
+    "id": 23,
+    "name": "Robot Vacuum",
+    "category": "Appliances",
+    "price": 240,
+    "rating": 4.5
+  },
+  {
+    "id": 24,
+    "name": "Action Camera 4K",
+    "category": "Cameras",
+    "price": 190,
+    "rating": 4.4
+  },
+  {
+    "id": 25,
+    "name": "Wi-Fi 6 Router",
+    "category": "Networking",
+    "price": 130,
+    "rating": 4.6
+  },
+  {
+    "id": 26,
+    "name": "Portable Bluetooth Speaker",
+    "category": "Audio",
+    "price": 60,
+    "rating": 4.4
+  },
+  {
+    "id": 27,
+    "name": "Graphic Drawing Tablet",
+    "category": "Peripherals",
+    "price": 85,
+    "rating": 4.3
+  },
+  {
+    "id": 28,
+    "name": "USB-C GaN Charger 65W",
+    "category": "Accessories",
+    "price": 45,
+    "rating": 4.6
+  },
+  {
+    "id": 29,
+    "name": "Smart Thermostat",
+    "category": "Smart Home",
+    "price": 180,
+    "rating": 4.5
+  },
+  {
+    "id": 30,
+    "name": "Ultrabook 13\"",
+    "category": "Computers",
+    "price": 950,
+    "rating": 4.7
+  },
+  {
+    "id": 31,
+    "name": "Budget Laptop 15\"",
+    "category": "Computers",
+    "price": 550,
+    "rating": 4.3
+  },
+  {
+    "id": 32,
+    "name": "1080p Webcam",
+    "category": "Peripherals",
+    "price": 35,
+    "rating": 4.2
+  },
+  {
+    "id": 33,
+    "name": "Wireless Presenter",
+    "category": "Accessories",
+    "price": 25,
+    "rating": 4.1
+  },
+  {
+    "id": 34,
+    "name": "E-ink eReader",
+    "category": "Electronics",
+    "price": 140,
+    "rating": 4.5
+  },
+  {
+    "id": 35,
+    "name": "Power Bank 20,000mAh",
+    "category": "Accessories",
+    "price": 38,
+    "rating": 4.5
+  },
+  {
+    "id": 36,
+    "name": "NVMe SSD 1TB",
+    "category": "Storage",
+    "price": 95,
+    "rating": 4.8
+  },
+  {
+    "id": 37,
+    "name": "External HDD 4TB",
+    "category": "Storage",
+    "price": 110,
+    "rating": 4.4
+  },
+  {
+    "id": 38,
+    "name": "Smart Doorbell",
+    "category": "Smart Home",
+    "price": 120,
+    "rating": 4.3
+  },
+  {
+    "id": 39,
+    "name": "Desk Mat",
+    "category": "Office Supplies",
+    "price": 22,
+    "rating": 4.3
+  },
+  {
+    "id": 40,
+    "name": "Portable Monitor 15.6\"",
+    "category": "Displays",
+    "price": 210,
+    "rating": 4.4
+  },
+  {
+    "id": 41,
+    "name": "USB Microphone",
+    "category": "Audio",
+    "price": 75,
+    "rating": 4.5
+  },
+  {
+    "id": 42,
+    "name": "Laser Printer",
+    "category": "Peripherals",
+    "price": 180,
+    "rating": 4.2
+  },
+  {
+    "id": 43,
+    "name": "Ergonomic Foot Rest",
+    "category": "Office Supplies",
+    "price": 30,
+    "rating": 4.3
+  },
+  {
+    "id": 44,
+    "name": "Cable Management Kit",
+    "category": "Accessories",
+    "price": 18,
+    "rating": 4.2
+  },
+  {
+    "id": 45,
+    "name": "Monitor Arm",
+    "category": "Peripherals",
+    "price": 45,
+    "rating": 4.4
+  },
+  {
+    "id": 46,
+    "name": "Standing Desk Converter",
+    "category": "Furniture",
+    "price": 95,
+    "rating": 4.4
+  },
+  {
+    "id": 47,
+    "name": "Wearable Sleep Tracker Ring",
+    "category": "Wearables",
+    "price": 180,
+    "rating": 4.3
+  },
+  {
+    "id": 48,
+    "name": "Wireless Ergonomic Trackball",
+    "category": "Electronics",
+    "price": 65,
+    "rating": 4.3
+  },
+  {
+    "id": 49,
+    "name": "USB-C Hub 8-in-1",
+    "category": "Accessories",
+    "price": 35,
+    "rating": 4.4
+  },
+  {
+    "id": 50,
+    "name": "Smart Surge Protector",
+    "category": "Smart Home",
+    "price": 40,
+    "rating": 4.5
+  },
+  {
+    "id": 51,
+    "name": "Promo USB Cable",
+    "category": "Accessories",
+    "price": 0,
+    "rating": 3.8
+  },
+  {
+    "id": 52,
+    "name": "Refurbished Keyboard",
+    "category": "Electronics",
+    "price": 20,
+    "rating": 3.9
+  },
+  {
+    "id": 53,
+    "name": "Gold-plated HDMI Cable",
+    "category": "Accessories",
+    "price": 999,
+    "rating": 2.1
+  },
+  {
+    "id": 54,
+    "name": "Premium Studio Headphones",
+    "category": "Audio",
+    "price": 600,
+    "rating": 4.9
+  },
+  {
+    "id": 55,
+    "name": "Defective Mouse (Demo)",
+    "category": "Electronics",
+    "price": 10,
+    "rating": 0.0
+  },
+  {
+    "id": 56,
+    "name": "Mystery Box",
+    "category": "Miscellaneous",
+    "price": 5,
+    "rating": 3.0
+  },
+  {
+    "id": 57,
+    "name": "Luxury Desk",
+    "category": "Furniture",
+    "price": 1200,
+    "rating": 5.0
+  },
+  {
+    "id": 58,
+    "name": "Tiny USB Drive 8GB",
+    "category": "Storage",
+    "price": 6,
+    "rating": 3.8
+  },
+  {
+    "id": 59,
+    "name": "Budget Smartwatch Lite",
+    "category": "Wearables",
+    "price": 25,
+    "rating": 3.7
+  },
+  {
+    "id": 60,
+    "name": "Paper Notebook",
+    "category": "Office Supplies",
+    "price": 3,
+    "rating": 4.2
+  },
+  {
+    "id": 61,
+    "name": "Clearance Webcam 720p",
+    "category": "Peripherals",
+    "price": 8,
+    "rating": 2.8
+  },
+  {
+    "id": 62,
+    "name": "Smart Plug Pro",
+    "category": "Electronics",
+    "price": 35,
+    "rating": 4.9
+  },
+  {
+    "id": 63,
+    "name": "Noise Meter",
+    "category": "Tools",
+    "price": 45,
+    "rating": 4.6
+  },
+  {
+    "id": 64,
+    "name": "Solar Power Bank",
+    "category": "Accessories",
+    "price": 70,
+    "rating": 4.7
+  },
+  {
+    "id": 65,
+    "name": "Ergonomic Desk Chair Pro",
+    "category": "Furniture",
+    "price": 400,
+    "rating": 4.9
+  }
+]

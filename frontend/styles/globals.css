@@ -1,0 +1,26 @@
+html, body { padding: 0; margin: 0; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif; }
+* { box-sizing: border-box; }
+.container { max-width: 800px; margin: 2rem auto; padding: 1rem; }
+table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #f7f7f7; }
+
+.toast {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  padding: 12px 14px;
+  background: rgba(0,0,0,0.85);
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  z-index: 9999;
+  max-width: 80vw;
+}
+.toast.success { background: rgba(22,163,74,0.95); }
+.toast.error { background: rgba(220,38,38,0.95); }
+.controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top: 8px; }
+.select { padding: 4px; }
+.button { padding: 6px 10px; border: 1px solid #ddd; background:#fafafa; cursor:pointer; }
+.button:disabled { opacity: 0.6; cursor: not-allowed; }
+.smallmuted { color:#666; font-size:12px; }
